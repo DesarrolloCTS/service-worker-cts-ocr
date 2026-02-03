@@ -1,0 +1,4 @@
+/home/cts/dev/ANAM/GestorDocumentosWorker/publish/appsettings.Development.json
+/home/cts/dev/ANAM/GestorDocumentosWorker/publish/appsettings.json
+/home/cts/dev/ANAM/GestorDocumentosWorker/publish/GestorDocumentosWorker.pdb
+/home/cts/dev/ANAM/GestorDocumentosWorker/publish/GestorDocumentosWorker

@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk.Worker">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UserSecretsId>dotnet-GestorDocumentosWorker-738f3605-f24d-4ad8-b0f6-bef5bf07d3ae</UserSecretsId>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Elastic.Clients.Elasticsearch" Version="9.2.3"/>
+    <PackageReference Include="EPPlus" Version="7.5.2"/>
+    <PackageReference Include="CsvHelper" Version="33.1.0"/>
+    <PackageReference Include="Dapper" Version="2.1.66"/>
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="10.0.2"/>
+    <PackageReference Include="Microsoft.Extensions.Hosting.Systemd" Version="10.0.2"/>
+    <PackageReference Include="Npgsql" Version="10.0.1"/>
+    <PackageReference Include="TesseractOCR" Version="5.5.1"/>
+    <PackageReference Include="Elasticsearch.Net" Version="7.17.5"/>
+  </ItemGroup>
+  <Target Name="CreateLinuxSymlinks" AfterTargets="Build" Condition="'$(OS)' == 'Unix'">
+    <Exec Command="ln -sf /usr/lib/x86_64-linux-gnu/libdl.so.2 $(OutputPath)libdl.so"/>
+    <Exec Command="ln -sf /usr/lib/x86_64-linux-gnu/liblept.so $(OutputPath)libleptonica-1.85.0.dll.so"/>
+    <Exec Command="ln -sf /usr/lib/x86_64-linux-gnu/libtesseract.so.5 $(OutputPath)libtesseract55.dll.so"/>
+  </Target>
+</Project>
