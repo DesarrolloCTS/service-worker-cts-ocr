@@ -1,0 +1,59 @@
+# =============================
+# Build output
+# =============================
+bin/
+obj/
+
+# =============================
+# IDE
+# =============================
+.vs/
+*.user
+*.suo
+.vscode/
+
+# =============================
+# NuGet packages
+# =============================
+*.nupkg
+packages/
+
+# =============================
+# Logs
+# =============================
+*.log
+logs/
+
+# =============================
+# Configs sensibles
+# =============================
+appsettings.*.json
+secrets.json
+.env
+
+# =============================
+# Temp / Generated files
+# =============================
+*.tmp
+*.temp
+*.bak
+*.swp
+*.DS_Store
+
+# PDFs e imágenes temporales generadas por OCR
+/tmp/
+*.png
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+
+# =============================
+# Docker (si llegas a usar)
+# =============================
+docker-compose.override.yml
+
+# =============================
+# OS específicos
+# =============================
+Thumbs.db
